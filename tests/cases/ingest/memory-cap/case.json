@@ -1,0 +1,191 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 81,
+      "title": "Old Title 81",
+      "url": "https://example.com/feeds/81.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    },
+    {
+      "id": 82,
+      "title": "Old Title 82",
+      "url": "https://example.com/feeds/82.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    },
+    {
+      "id": 83,
+      "title": "Old Title 83",
+      "url": "https://example.com/feeds/83.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    },
+    {
+      "id": 84,
+      "title": "Old Title 84",
+      "url": "https://example.com/feeds/84.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    },
+    {
+      "id": 85,
+      "title": "Old Title 85",
+      "url": "https://example.com/feeds/85.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    },
+    {
+      "id": 86,
+      "title": "Old Title 86",
+      "url": "https://example.com/feeds/86.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    },
+    {
+      "id": 87,
+      "title": "Old Title 87",
+      "url": "https://example.com/feeds/87.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [
+    {
+      "path": "feeds/81_200.txt",
+      "mode": "fill",
+      "sizeBytes": 31000000,
+      "fillChar": "a"
+    },
+    {
+      "path": "feeds/82_200.txt",
+      "mode": "fill",
+      "sizeBytes": 31000000,
+      "fillChar": "a"
+    },
+    {
+      "path": "feeds/83_200.txt",
+      "mode": "fill",
+      "sizeBytes": 31000000,
+      "fillChar": "a"
+    },
+    {
+      "path": "feeds/84_200.txt",
+      "mode": "fill",
+      "sizeBytes": 31000000,
+      "fillChar": "a"
+    },
+    {
+      "path": "feeds/85_200.txt",
+      "mode": "fill",
+      "sizeBytes": 31000000,
+      "fillChar": "a"
+    },
+    {
+      "path": "feeds/86_200.txt",
+      "mode": "fill",
+      "sizeBytes": 31000000,
+      "fillChar": "a"
+    },
+    {
+      "path": "feeds/87_200.txt",
+      "mode": "fill",
+      "sizeBytes": 31000000,
+      "fillChar": "a"
+    }
+  ],
+  "checks": {
+    "contains": [
+      "WHERE id=85"
+    ],
+    "notContains": [
+      "WHERE id=86",
+      "WHERE id=87",
+      "feeds/86_200.txt"
+    ]
+  },
+  "description": "Seven 31 MB junk bodies: after ~150 MB read, the remaining feeds are skipped (files kept, no UPDATE)",
+  "slow": true
+}

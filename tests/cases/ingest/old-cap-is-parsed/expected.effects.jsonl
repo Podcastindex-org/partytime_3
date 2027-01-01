@@ -1,0 +1,6 @@
+{"k":"sql","q":"SELECT feeds.id, feeds.title, feeds.url, feeds.content, feeds.newest_item_pubdate, feeds.update_frequency, feeds.podcast_owner, feeds.parsenow, feeds.dead, feeds.priority, MIN(apple.itunes_id) AS apple_itunes_id, feeds.itunes_id AS itunes_id, feeds.chash, COUNT(nfitems.id) AS itemcount, guids.guid AS podcastguid, feeds.podcast_chapters AS item_content_hash FROM newsfeeds AS feeds LEFT JOIN directory_apple AS apple ON feeds.url = apple.feed_url LEFT JOIN nfitems AS nfitems ON feeds.id = nfitems.feedid LEFT JOIN nfguids AS guids ON feeds.id = guids.feedid WHERE (feeds.id = 79) GROUP BY feeds.id ORDER BY feeds.id ASC LIMIT 1000"}
+{"k":"unlink","path":"/opt/aggrivator/feeds/79_200.txt","ok":true}
+{"k":"write","path":"/opt/aggrivator/saved/79_error.txt","ok":true,"sha256":"79aae4a319de47771bcb0ee999f9806032245530860e481ecc0541e2801de4dc","bytes":34999947}
+{"k":"sql","q":"UPDATE newsfeeds SET itunes_id=NULL,updated=0,lastcheck=1758801540,lasthttpstatus=200,parse_errors=parse_errors+1,pullnow=0,parsenow=0 WHERE id=79"}
+{"k":"unlink","path":"/opt/aggrivator/drinks.txt","ok":true}
+{"k":"exit","code":0}

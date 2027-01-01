@@ -1,0 +1,11 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/101.xml
+1758801540
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Show</title>
+<item><title>Episode</title><guid>guid-1</guid><pubDate>Wed, 24 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep.m4v" length="1000" type=""/></item>
+</channel>
+</rss>

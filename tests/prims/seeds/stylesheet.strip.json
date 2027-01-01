@@ -1,0 +1,6 @@
+[
+ "<?xml-stylesheet href=\"a\"?><a/>",
+ "<?xml-stylesheet\nhref=\"a\"?>\n<?xml-stylesheet href=\"b\"?><a/>",
+ "<?xml-stylesheet href=\"a\"<a/>",
+ "none"
+]

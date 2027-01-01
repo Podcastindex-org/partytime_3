@@ -1,0 +1,3 @@
+{"k":"sql","q":"SELECT feeds.id, feeds.url, feeds.content, apple.itunes_id FROM newsfeeds AS feeds LEFT JOIN directory_apple AS apple ON feeds.url = apple.feed_url WHERE feeds.url = \"https://example.com/a\"b\" ORDER BY feeds.id ASC LIMIT 1000"}
+{"k":"unlink","path":"/opt/aggrivator/drinks.txt","ok":true}
+{"k":"exit","code":0}

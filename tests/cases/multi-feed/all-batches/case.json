@@ -1,0 +1,68 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 101,
+      "title": "Old Title 101",
+      "url": "https://example.com/feeds/101.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    },
+    {
+      "id": 102,
+      "title": "Old Title 102",
+      "url": "https://example.com/feeds/102.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "INSERT INTO `nfcategories`",
+      "INSERT INTO `pubsub`",
+      "INSERT INTO `nfitem_chapters`",
+      "INSERT INTO `nfitem_soundbites`",
+      "INSERT INTO `nfitem_persons`",
+      "INSERT INTO `nfitem_socialinteract`",
+      "INSERT INTO `nfitem_transcripts`",
+      "INSERT INTO `nfitem_value`",
+      "INSERT INTO `nfitem_valuetimesplits`",
+      "INSERT INTO `nfvalue`",
+      "INSERT INTO `nffunding`",
+      "INSERT INTO `nfguids`",
+      "INSERT INTO `nfmediums`",
+      "INSERT INTO `nfpodrolls`",
+      "INSERT INTO `nflocations`",
+      "INSERT INTO `nfpersons`",
+      "INSERT INTO `nfliveitems`"
+    ]
+  },
+  "description": "Two feeds that each feed every flush batch: batches are combined and flushed in the fixed order"
+}

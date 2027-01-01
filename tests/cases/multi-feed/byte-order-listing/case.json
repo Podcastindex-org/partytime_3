@@ -1,0 +1,70 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 4,
+      "title": "Old Title 4",
+      "url": "https://example.com/feeds/4.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    },
+    {
+      "id": 30,
+      "title": "Old Title 30",
+      "url": "https://example.com/feeds/30.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    },
+    {
+      "id": 200,
+      "title": "Old Title 200",
+      "url": "https://example.com/feeds/200.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "(feeds.id = 200 OR feeds.id = 30 OR feeds.id = 4)"
+    ]
+  },
+  "description": "Files 200/30/4 are listed in byte order (200, 30, 4) in the SELECT; rows come back ordered by id"
+}

@@ -1,0 +1,43 @@
+{"in":{"t":"s","v":""},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":" "},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"Full"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"full"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"trailer"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"BONUS"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"bonus episode"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"fulltrailer"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"garbage"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"u"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"n","v":"5"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"serial"},"out":{"t":"s","v":"serial"}}
+{"in":{"t":"s","v":"Episodic"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"podcast"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"music"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"musicL"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"MUSICL"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"video"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"film"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"radio"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"course"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"audiobook"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"publisher"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"podcast music"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"live"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"LIVE"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"start"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"started"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"yes"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"true"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"end"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"ended"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"no"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"none"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"pending"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"pend"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"activitypub"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"activity pub"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"ActivityPub"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"twitter"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"lightning"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":"bluesky"},"out":{"t":"s","v":"episodic"}}
+{"in":{"t":"s","v":" "},"out":{"t":"s","v":"episodic"}}

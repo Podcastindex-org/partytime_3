@@ -1,0 +1,20 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/101.xml
+1758801540
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Show</title>
+<item><title>Episode 1</title><guid>guid-1</guid><pubDate>Wed, 24 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep1.mp3" length="1000" type="audio/mpeg"/></item>
+<item><title>Episode 2</title><guid>guid-2</guid><pubDate>Tue, 23 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep2.mp3" length="1000" type="audio/mpeg"/></item>
+<item><title>Episode 3</title><guid>guid-3</guid><pubDate>Mon, 22 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep3.mp3" length="1000" type="audio/mpeg"/></item>
+<item><title>Episode 4</title><guid>guid-4</guid><pubDate>Sun, 21 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep4.mp3" length="1000" type="audio/mpeg"/></item>
+<item><title>Episode 5</title><guid>guid-5</guid><pubDate>Sat, 20 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep5.mp3" length="1000" type="audio/mpeg"/></item>
+<item><title>Episode 6</title><guid>guid-6</guid><pubDate>Fri, 19 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep6.mp3" length="1000" type="audio/mpeg"/></item>
+<item><title>Episode 7</title><guid>guid-7</guid><pubDate>Thu, 18 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep7.mp3" length="1000" type="audio/mpeg"/></item>
+<item><title>Episode 8</title><guid>guid-8</guid><pubDate>Wed, 17 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep8.mp3" length="1000" type="audio/mpeg"/></item>
+<item><title>Episode 9</title><guid>guid-9</guid><pubDate>Tue, 16 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep9.mp3" length="1000" type="audio/mpeg"/></item>
+<item><title>Episode 10</title><guid>guid-10</guid><pubDate>Mon, 15 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep10.mp3" length="1000" type="audio/mpeg"/></item>
+</channel>
+</rss>

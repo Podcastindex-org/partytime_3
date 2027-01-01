@@ -1,0 +1,5 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/101.xml
+1758801540
+<rss version="2.0"><channel><title>Bad ÿþÃ bytes</title><item><title>Episode</title><guid>guid-1</guid><pubDate>Wed, 24 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/ep1.mp3" length="1000" type="audio/mpeg"/></item></channel></rss>

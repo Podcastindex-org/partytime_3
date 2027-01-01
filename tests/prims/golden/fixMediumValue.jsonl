@@ -1,0 +1,43 @@
+{"in":{"t":"s","v":""},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":" "},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"Full"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"full"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"trailer"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"BONUS"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"bonus episode"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"fulltrailer"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"garbage"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"u"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"n","v":"5"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"serial"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"Episodic"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"podcast"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"music"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"music"}]]}}
+{"in":{"t":"s","v":"musicL"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"musicL"}]]}}
+{"in":{"t":"s","v":"MUSICL"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"musicL"}]]}}
+{"in":{"t":"s","v":"video"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"video"}]]}}
+{"in":{"t":"s","v":"film"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"film"}]]}}
+{"in":{"t":"s","v":"radio"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"radio"}]]}}
+{"in":{"t":"s","v":"course"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"course"}]]}}
+{"in":{"t":"s","v":"audiobook"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"audiobook"}]]}}
+{"in":{"t":"s","v":"publisher"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"publisher"}]]}}
+{"in":{"t":"s","v":"podcast music"},"out":{"t":"o","v":[["declared",{"t":"b","v":true}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"live"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"LIVE"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"start"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"started"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"yes"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"true"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"end"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"ended"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"no"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"none"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"pending"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"pend"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"activitypub"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"activity pub"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"ActivityPub"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"twitter"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"lightning"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":"bluesky"},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}
+{"in":{"t":"s","v":" "},"out":{"t":"o","v":[["declared",{"t":"b","v":false}],["medium",{"t":"s","v":"podcast"}]]}}

@@ -1,0 +1,18 @@
+{"k":"sql","q":"SELECT feeds.id, feeds.title, feeds.url, feeds.content, feeds.newest_item_pubdate, feeds.update_frequency, feeds.podcast_owner, feeds.parsenow, feeds.dead, feeds.priority, MIN(apple.itunes_id) AS apple_itunes_id, feeds.itunes_id AS itunes_id, feeds.chash, COUNT(nfitems.id) AS itemcount, guids.guid AS podcastguid, feeds.podcast_chapters AS item_content_hash FROM newsfeeds AS feeds LEFT JOIN directory_apple AS apple ON feeds.url = apple.feed_url LEFT JOIN nfitems AS nfitems ON feeds.id = nfitems.feedid LEFT JOIN nfguids AS guids ON feeds.id = guids.feedid WHERE (feeds.id = 81 OR feeds.id = 82 OR feeds.id = 83 OR feeds.id = 84 OR feeds.id = 85 OR feeds.id = 86 OR feeds.id = 87) GROUP BY feeds.id ORDER BY feeds.id ASC LIMIT 1000"}
+{"k":"unlink","path":"/opt/aggrivator/feeds/81_200.txt","ok":true}
+{"k":"write","path":"/opt/aggrivator/saved/81_error.txt","ok":true,"sha256":"c27ac7261016c89ce5538d343fd02039e7eb08679a828c2bd332e8330eea2d22","bytes":30999946}
+{"k":"sql","q":"UPDATE newsfeeds SET itunes_id=NULL,updated=0,lastcheck=1758801540,lasthttpstatus=200,parse_errors=parse_errors+1,pullnow=0,parsenow=0 WHERE id=81"}
+{"k":"unlink","path":"/opt/aggrivator/feeds/82_200.txt","ok":true}
+{"k":"write","path":"/opt/aggrivator/saved/82_error.txt","ok":true,"sha256":"c27ac7261016c89ce5538d343fd02039e7eb08679a828c2bd332e8330eea2d22","bytes":30999946}
+{"k":"sql","q":"UPDATE newsfeeds SET itunes_id=NULL,updated=0,lastcheck=1758801540,lasthttpstatus=200,parse_errors=parse_errors+1,pullnow=0,parsenow=0 WHERE id=82"}
+{"k":"unlink","path":"/opt/aggrivator/feeds/83_200.txt","ok":true}
+{"k":"write","path":"/opt/aggrivator/saved/83_error.txt","ok":true,"sha256":"c27ac7261016c89ce5538d343fd02039e7eb08679a828c2bd332e8330eea2d22","bytes":30999946}
+{"k":"sql","q":"UPDATE newsfeeds SET itunes_id=NULL,updated=0,lastcheck=1758801540,lasthttpstatus=200,parse_errors=parse_errors+1,pullnow=0,parsenow=0 WHERE id=83"}
+{"k":"unlink","path":"/opt/aggrivator/feeds/84_200.txt","ok":true}
+{"k":"write","path":"/opt/aggrivator/saved/84_error.txt","ok":true,"sha256":"c27ac7261016c89ce5538d343fd02039e7eb08679a828c2bd332e8330eea2d22","bytes":30999946}
+{"k":"sql","q":"UPDATE newsfeeds SET itunes_id=NULL,updated=0,lastcheck=1758801540,lasthttpstatus=200,parse_errors=parse_errors+1,pullnow=0,parsenow=0 WHERE id=84"}
+{"k":"unlink","path":"/opt/aggrivator/feeds/85_200.txt","ok":true}
+{"k":"write","path":"/opt/aggrivator/saved/85_error.txt","ok":true,"sha256":"c27ac7261016c89ce5538d343fd02039e7eb08679a828c2bd332e8330eea2d22","bytes":30999946}
+{"k":"sql","q":"UPDATE newsfeeds SET itunes_id=NULL,updated=0,lastcheck=1758801540,lasthttpstatus=200,parse_errors=parse_errors+1,pullnow=0,parsenow=0 WHERE id=85"}
+{"k":"unlink","path":"/opt/aggrivator/drinks.txt","ok":true}
+{"k":"exit","code":0}

@@ -1,0 +1,15 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "lasthttpstatus=404,updated=0, pullnow=0, parsenow=0 WHERE id=55"
+    ]
+  },
+  "description": "One 404 file: deleted and lasthttpstatus=404"
+}

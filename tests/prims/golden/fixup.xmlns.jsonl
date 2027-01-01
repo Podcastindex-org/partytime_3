@@ -1,0 +1,2 @@
+{"in":{"t":"s","v":"<a xmlns:b=\"1\"xmlns:c=\"2\"/>"},"out":{"t":"s","v":"<a  xmlns:b=\"1\" xmlns:c=\"2\"/>"}}
+{"in":{"t":"s","v":"noxmlns"},"out":{"t":"s","v":"noxmlns"}}

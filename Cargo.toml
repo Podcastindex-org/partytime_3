@@ -1,0 +1,26 @@
+[package]
+name = "partytime3"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of podcastindex.org partytime2.js with byte-identical side effects"
+license = "MIT"
+publish = false
+
+[features]
+# Podcast Index production specifics: per-feed quirks and the parity tooling. Off in the public export.
+default = []
+pi = []
+
+[dependencies]
+md-5 = "0.10"
+regex = "1"
+ryu-js = "1"
+sha1 = "0.10"
+sha2 = "0.10"
+
+[profile.release]
+debug = 1
+
+[dev-dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order", "raw_value", "unbounded_depth"] }

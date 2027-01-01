@@ -1,0 +1,11 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/102.xml
+1758801540
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Everything 2</title><itunes:category text="Technology"/><atom:link rel="hub" href="https://hub.example/"/><atom:link rel="self" href="https://example.com/self.xml"/><podcast:value type="lightning" method="keysend"><podcast:valueRecipient name="H" address="1" split="100"/></podcast:value><podcast:funding url="https://give.example/">Give</podcast:funding><podcast:guid>917393e3-1b1e-5cef-ace4-edaa54e1f812</podcast:guid><podcast:medium>music</podcast:medium><podcast:podroll><podcast:remoteItem feedGuid="a"/><podcast:remoteItem feedGuid="b"/></podcast:podroll><podcast:location>Earth</podcast:location><podcast:person>Host</podcast:person><podcast:liveItem status="live"><guid>live-2</guid><enclosure url="https://example.com/live2.mp3"/></podcast:liveItem>
+<item><title>Episode</title><guid>e2</guid><pubDate>Wed, 24 Sep 2025 12:00:00 GMT</pubDate><enclosure url="https://example.com/e2.mp3" length="1000" type="audio/mpeg"/><podcast:transcript url="https://example.com/t.vtt" type="text/vtt"/><podcast:chapters url="https://example.com/c.json"/><podcast:soundbite startTime="1" duration="2">SB</podcast:soundbite><podcast:person role="guest">Guest</podcast:person><podcast:socialInteract uri="https://s.example/1" protocol="activitypub"/><podcast:value type="lightning"><podcast:valueRecipient name="H" split="100"/><podcast:valueTimeSplit startTime="1" duration="2"/></podcast:value></item>
+</channel>
+</rss>

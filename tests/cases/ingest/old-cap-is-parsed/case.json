@@ -1,0 +1,44 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 79,
+      "title": "Old Title 79",
+      "url": "https://example.com/feeds/79.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [
+    {
+      "path": "feeds/79_200.txt",
+      "mode": "sparse",
+      "sizeBytes": 35000001
+    }
+  ],
+  "checks": {
+    "contains": [
+      "parse_errors=parse_errors+1"
+    ],
+    "notContains": [
+      "lasthttpstatus=200,updated=0, pullnow=0, parsenow=0 WHERE id=79"
+    ]
+  },
+  "description": "File of 35,000,001 bytes, over partytime2's cap: read and parsed (NUL body -> error path), not skipped (D-005)",
+  "slow": true
+}

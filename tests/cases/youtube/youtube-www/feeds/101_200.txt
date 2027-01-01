@@ -1,0 +1,33 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/101.xml
+1758801540
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <title>Channel &amp; Title</title>
+ <author>
+  <name>Channel Author</name>
+ </author>
+ <entry>
+  <yt:videoId>abc123</yt:videoId>
+  <title>Video One</title>
+  <published>2025-09-20T10:00:00+00:00</published>
+  <media:group>
+   <media:title>Video One</media:title>
+   <media:content url="https://www.youtube.com/v/abc123?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/abc123/hqdefault.jpg" width="480" height="360"/>
+   <media:description>First</media:description>
+  </media:group>
+ </entry>
+ <entry>
+  <yt:videoId>def456</yt:videoId>
+  <title>Video Two</title>
+  <published>2025-09-22T10:00:00+00:00</published>
+  <media:group>
+   <media:title>Video Two</media:title>
+   <media:content url="https://www.youtube.com/v/def456?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/def456/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Second</media:description>
+  </media:group>
+ </entry>
+</feed>

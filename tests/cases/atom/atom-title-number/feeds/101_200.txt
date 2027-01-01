@@ -1,0 +1,9 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/101.xml
+1758801540
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<title>7</title>
+<entry><id>urn:uuid:entry-1</id><title>Entry</title><updated>2025-09-24T10:00:00Z</updated><link rel="enclosure" href="https://example.com/a1.mp3" length="2000" type="audio/mpeg"/><link rel="alternate" href="https://example.com/entry"/></entry>
+</feed>

@@ -1,0 +1,35 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 101,
+      "title": "Old Title 101",
+      "url": "https://example.com/feeds/101.xml",
+      "content": "",
+      "newest_item_pubdate": 1758715200,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 900,
+      "podcastguid": null,
+      "item_content_hash": "ffffffffffffffffffffffffffffffff"
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "notContains": [
+      "ON DUPLICATE KEY UPDATE title"
+    ]
+  },
+  "description": "1000 items and a changed hash: no ODKU (items.length < 1000 is false)",
+  "slow": true
+}

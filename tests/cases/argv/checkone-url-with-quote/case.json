@@ -1,0 +1,17 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [
+    "https://example.com/a\"b"
+  ],
+  "drinks": true,
+  "rows": [],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "WHERE feeds.url = \"https://example.com/a\"b\""
+    ]
+  },
+  "description": "URL containing a double quote is concatenated into the SQL unescaped"
+}

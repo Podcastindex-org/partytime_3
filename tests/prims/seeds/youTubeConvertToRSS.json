@@ -1,0 +1,14 @@
+[
+ [
+  "<feed><title>T &amp; U</title><author><name>N</name></author><entry><yt:videoId>v1</yt:videoId><title>V</title><published>2025-09-20T10:00:00+00:00</published><media:group><media:content url=\"https://y/v1\"/><media:thumbnail url=\"https://i/v1.jpg\"/><media:description>D</media:description></media:group></entry></feed>",
+  "https://www.youtube.com/feeds/videos.xml?channel_id=U"
+ ],
+ [
+  "<feed></feed>",
+  "https://youtube.com/x"
+ ],
+ [
+  "<feed><title>T &amp; U</title><author><name>N</name></author><entry><yt:videoId>v1</yt:videoId><title>V</title><published>bad</published><media:group><media:content url=\"https://y/v1\"/><media:thumbnail url=\"https://i/v1.jpg\"/><media:description>D</media:description></media:group></entry></feed>",
+  "u'\""
+ ]
+]

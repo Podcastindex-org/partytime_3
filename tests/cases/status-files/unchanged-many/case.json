@@ -1,0 +1,15 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "id=70  OR  id=71  OR  id=72"
+    ]
+  },
+  "description": "304, 429 and 201 are all \"unchanged\": one UPDATE, ids ORed in listing order"
+}

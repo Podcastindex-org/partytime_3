@@ -1,0 +1,48 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 101,
+      "title": "Old Title 101",
+      "url": "https://example.com/feeds/101.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 2,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [
+    {
+      "match": "INSERT INTO nfitems",
+      "reply": {
+        "affectedRows": 0,
+        "insertId": 0
+      }
+    }
+  ],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "id = LAST_INSERT_ID(id)",
+      "VALUES  (0,'https://example.com/t1.vtt',3)"
+    ]
+  },
+  "description": "D-003 is text only: a scripted ODKU reply with insertId 0 still keys the children to item 0",
+  "conf": {
+    "partytime": {
+      "cg_partytime_hostid": "9"
+    }
+  }
+}

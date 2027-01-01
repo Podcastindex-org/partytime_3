@@ -1,0 +1,41 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 101,
+      "title": "Old Title 101",
+      "url": "https://example.com/feeds/101.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 2,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "image = VALUES(image), id = LAST_INSERT_ID(id)",
+      "VALUES  (1000,'https://example.com/t1.vtt',3)"
+    ],
+    "exit": 0
+  },
+  "description": "D-003: parsenow=2 takes the ODKU path; the item INSERT ends with id = LAST_INSERT_ID(id)",
+  "conf": {
+    "partytime": {
+      "cg_partytime_hostid": "9"
+    }
+  }
+}

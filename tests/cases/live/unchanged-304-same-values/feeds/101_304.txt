@@ -1,0 +1,4 @@
+0
+[[NO_ETAG]]
+https://example.com/feed.xml
+1758801540

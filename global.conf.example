@@ -1,0 +1,24 @@
+; partytime3 reads this file from <root>/opt/api.podcastindex.org/conf/global.conf.
+; Replace every <placeholder>. Sections and keys are the ones partytime3 reads.
+
+[logging]
+cg_log_errors_only=<0 or 1>
+cg_errlog=<error log file name, e.g. error.log>
+cg_acclog=<access log file name, e.g. access.log>
+cg_dbglog=<debug log file name, e.g. debug.log>
+
+[database]
+cg_dbhost=<MySQL host; the port is always 3306>
+cg_dbname=<database name, e.g. pcapi>
+cg_dbuser=<MySQL user, created WITH mysql_native_password>
+cg_dbpass=<password>
+
+[folders]
+cg_log=<log folder, relative to <root>/opt/api.podcastindex.org/, e.g. logs>
+
+[tables]
+cg_table_newsfeeds=<feeds table, e.g. newsfeeds>
+cg_table_newsfeed_items=<items table, e.g. nfitems>
+
+[partytime]
+cg_partytime_hostid=<a small integer naming this host>

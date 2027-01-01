@@ -1,0 +1,11 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {},
+  "description": "A 304 for a feed whose row already holds the values the UPDATE sets: MySQL changes nothing, and mysqljs (FOUND_ROWS) still reports 1 affected row, so partytime2 does not throw"
+}

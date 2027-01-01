@@ -1,0 +1,52 @@
+{"in":{"t":"s","v":"<rss version=\"2.0\"><channel><title>t</title></channel></rss>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<rss version=\"2.0\"xmlns:itunes=\"http://x\"><channel/></rss>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidAttr"}],["msg",{"t":"s","v":"Attribute 'xmlns:itunes' has no space in starting."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"19"}]]}]]}}
+{"in":{"t":"s","v":"<a><b c=\"1\">t</b></a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidTag"}],["msg",{"t":"s","v":"Tag 'b c=\"1\"' is an invalid name."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"12"}]]}]]}}
+{"in":{"t":"s","v":"<a>Tom & Jerry</a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidChar"}],["msg",{"t":"s","v":"char '&' is not expected."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"8"}]]}]]}}
+{"in":{"t":"s","v":"<a>A &nbsp; B</a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a href=\"a?b=1&c=2\"/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a>a < b</a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidTag"}],["msg",{"t":"s","v":"Invalid space after '<'."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"7"}]]}]]}}
+{"in":{"t":"s","v":"<a><b></a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidTag"}],["msg",{"t":"s","v":"Expected closing tag 'b' (opened in line 1, col 4) instead of closing tag 'a'."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"7"}]]}]]}}
+{"in":{"t":"s","v":"hello"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidChar"}],["msg",{"t":"s","v":"char 'h' is not expected."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"1"}]]}]]}}
+{"in":{"t":"s","v":""},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidXml"}],["msg",{"t":"s","v":"Start tag expected."}],["line",{"t":"n","v":"1"}],["col",{"t":"u"}]]}]]}}
+{"in":{"t":"s","v":"<a/><b/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<!DOCTYPE a><a/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<!DOCTYPE a [<!ENTITY x \"y\">]><a>&x;</a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a><!-- c --></a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a><!-- c -- d --></a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<?xml version=\"1.0\"?><a/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a b=1/>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidAttr"}],["msg",{"t":"s","v":"Attribute 'b' is without value."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"4"}]]}]]}}
+{"in":{"t":"s","v":"<a b=\"1\" b=\"2\"/>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidAttr"}],["msg",{"t":"s","v":"Attribute 'b' is repeated."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"10"}]]}]]}}
+{"in":{"t":"s","v":"<a b/>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidAttr"}],["msg",{"t":"s","v":"boolean attribute 'b' is not allowed."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"4"}]]}]]}}
+{"in":{"t":"s","v":"<a><![CDATA[x]]></a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a><![CDATA[x]]</a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidTag"}],["msg",{"t":"s","v":"Unclosed tag 'a'."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"1"}]]}]]}}
+{"in":{"t":"s","v":"<a:b xmlns:a=\"u\"/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a>\u0001</a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<1a/>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidTag"}],["msg",{"t":"s","v":"Tag '1a' is an invalid name."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"4"}]]}]]}}
+{"in":{"t":"s","v":"<a></A>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidTag"}],["msg",{"t":"s","v":"Expected closing tag 'a' (opened in line 1, col 1) instead of closing tag 'A'."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"4"}]]}]]}}
+{"in":{"t":"s","v":"<a b=\"<\"/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a>&#xZZ;</a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidChar"}],["msg",{"t":"s","v":"char '&' is not expected."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"4"}]]}]]}}
+{"in":{"t":"s","v":" <a/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a/> trailing"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<?xml-stylesheet href=\"x\"?><a/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a></a></b>"},"throw":{"name":"TypeError","message":"Cannot read properties of undefined (reading 'tagName')"}}
+{"in":{"t":"s","v":"</a>"},"throw":{"name":"TypeError","message":"Cannot read properties of undefined (reading 'tagName')"}}
+{"in":{"t":"s","v":"<a>&</a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidChar"}],["msg",{"t":"s","v":"char '&' is not expected."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"4"}]]}]]}}
+{"in":{"t":"s","v":"<a>x</a>tail"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidXml"}],["msg",{"t":"s","v":"Extra text at the end"}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"9"}]]}]]}}
+{"in":{"t":"s","v":"<a>&#12x;</a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidChar"}],["msg",{"t":"s","v":"char '&' is not expected."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"4"}]]}]]}}
+{"in":{"t":"s","v":"<a b=\"1\"c=\"2\"/>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidAttr"}],["msg",{"t":"s","v":"Attribute 'c' has no space in starting."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"9"}]]}]]}}
+{"in":{"t":"s","v":"<a b=/>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidAttr"}],["msg",{"t":"s","v":"Attribute 'b' is without value."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"4"}]]}]]}}
+{"in":{"t":"s","v":"<a><b><c>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidXml"}],["msg",{"t":"s","v":"Invalid '[    \"a\",    \"b\",    \"c\"]' found."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"1"}]]}]]}}
+{"in":{"t":"s","v":"<a>\r\n<b>\n</c></a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidTag"}],["msg",{"t":"s","v":"Expected closing tag 'b' (opened in line 2, col 1) instead of closing tag 'c'."}],["line",{"t":"n","v":"3"}],["col",{"t":"n","v":"1"}]]}]]}}
+{"in":{"t":"s","v":"﻿<a/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a><?xml v?></a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"  <?xml version=\"1.0\"?><a/>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidXml"}],["msg",{"t":"s","v":"XML declaration allowed only at the start of the document."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"8"}]]}]]}}
+{"in":{"t":"s","v":"<a><!DOCTYPE x><![CDATA[<]]><!-- - --></a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a>&abcdefghijklmnopqrstu;</a>"},"out":{"t":"o","v":[["err",{"t":"o","v":[["code",{"t":"s","v":"InvalidChar"}],["msg",{"t":"s","v":"char '&' is not expected."}],["line",{"t":"n","v":"1"}],["col",{"t":"n","v":"4"}]]}]]}}
+{"in":{"t":"s","v":"<a hasOwnProperty=\"1\" b=\"2\">x</a>"},"throw":{"name":"TypeError","message":"attrNames.hasOwnProperty is not a function"}}
+{"in":{"t":"s","v":"<a __proto__=\"1\" __proto__=\"2\">x</a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a b=\"1\" hasOwnProperty=\"2\"/>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a hasOwnProperty=\"1\" hasOwnProperty=\"2\"/>"},"throw":{"name":"TypeError","message":"attrNames.hasOwnProperty is not a function"}}
+{"in":{"t":"s","v":"<a constructor=\"1\" toString=\"2\">x</a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a><![abcde😀 more]]></a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a><![]]>XY😀</a>"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"<a><![ab😀c&amp;d😀]]></a>"},"out":{"t":"b","v":true}}

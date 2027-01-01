@@ -1,0 +1,12 @@
+{"in":{"t":"s","v":"Society &amp; Culture"},"out":{"t":"a","v":[{"t":"s","v":"society"},{"t":"s","v":"culture"}]}}
+{"in":{"t":"s","v":"Society & Culture"},"out":{"t":"a","v":[{"t":"s","v":"society"},{"t":"s","v":"&"},{"t":"s","v":"culture"}]}}
+{"in":{"t":"s","v":"True Crime"},"out":{"t":"a","v":[{"t":"s","v":"true"},{"t":"s","v":"crime"}]}}
+{"in":{"t":"s","v":"  Leading"},"out":{"t":"a","v":[{"t":"s","v":""},{"t":"s","v":"leading"}]}}
+{"in":{"t":"s","v":"Role-Playing"},"out":{"t":"a","v":[{"t":"s","v":"role-playing"}]}}
+{"in":{"t":"s","v":"TV &amp; Film"},"out":{"t":"a","v":[{"t":"s","v":"tv"},{"t":"s","v":"film"}]}}
+{"in":{"t":"s","v":"Kids &amp; Family &amp; More"},"out":{"t":"a","v":[{"t":"s","v":"kids"},{"t":"s","v":"family"},{"t":"s","v":"&amp;"},{"t":"s","v":"more"}]}}
+{"in":{"t":"s","v":""},"out":{"t":"a","v":[{"t":"s","v":""}]}}
+{"in":{"t":"s","v":"Foo 𖺠 BAR"},"out":{"t":"a","v":[{"t":"s","v":"foo"},{"t":"s","v":"𖺠"},{"t":"s","v":"bar"}]}}
+{"in":{"t":"s","v":"AΣʕ Arts"},"out":{"t":"a","v":[{"t":"s","v":"aσʕ"},{"t":"s","v":"arts"}]}}
+{"in":{"t":"s","v":"TV Σ News"},"out":{"t":"a","v":[{"t":"s","v":"tv"},{"t":"s","v":"σ"},{"t":"s","v":"news"}]}}
+{"in":{"t":"s","v":"AΣ𞀰B"},"out":{"t":"a","v":[{"t":"s","v":"aς𞀰b"}]}}

@@ -1,0 +1,15 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "WHERE  (  id=56  ) "
+    ]
+  },
+  "description": "One 304 file: single UPDATE with an id=? list"
+}

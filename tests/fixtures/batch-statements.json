@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Catmap",
+    "pre": "INSERT INTO `nfcategories` (`feedid`, `catid1`, `catid2`, `catid3`, `catid4`, `catid5`, `catid6`, `catid7`, `catid8`, `catid9`, `catid10`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE catid1 = VALUES(catid1),catid2 = VALUES(catid2),catid3 = VALUES(catid3),catid4 = VALUES(catid4),catid5 = VALUES(catid5),catid6 = VALUES(catid6),catid7 = VALUES(catid7),catid8 = VALUES(catid8),catid9 = VALUES(catid9),catid10 = VALUES(catid10) "
+  },
+  {
+    "name": "Pubsub",
+    "pre": "INSERT INTO `pubsub` (`feedid`, `hub_url`, `self_url`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE hub_url = VALUES(hub_url),self_url = VALUES(self_url) "
+  },
+  {
+    "name": "Chapters",
+    "pre": "INSERT INTO `nfitem_chapters` (`itemid`, `url`, `type`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE url = VALUES(url), type = VALUES(type) "
+  },
+  {
+    "name": "Soundbites",
+    "pre": "INSERT INTO `nfitem_soundbites` (`itemid`, `title`, `start_time`, `duration`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE title = VALUES(title) "
+  },
+  {
+    "name": "Persons",
+    "pre": "INSERT INTO `nfitem_persons` (`itemid`, `name`, `role`, `grp`, `img`, `href`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE name = VALUES(name), role = VALUES(role), grp = VALUES(grp), img = VALUES(img), href = VALUES(href) "
+  },
+  {
+    "name": "SocialInteract",
+    "pre": "INSERT INTO `nfitem_socialinteract` (`itemid`, `uri`, `protocol`, `accountId`, `accountUrl`, `priority`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE protocol = VALUES(protocol), accountId = VALUES(accountId), accountUrl = VALUES(accountUrl), priority = VALUES(priority) "
+  },
+  {
+    "name": "Transcripts",
+    "pre": "INSERT INTO `nfitem_transcripts` (`itemid`, `url`, `type`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE url = VALUES(url), type = VALUES(type) "
+  },
+  {
+    "name": "ValueItem",
+    "pre": "INSERT INTO `nfitem_value` (`itemid`, `value_block`, `type`, `createdon`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE value_block = VALUES(value_block), type = VALUES(type) "
+  },
+  {
+    "name": "ValueTimeSplit",
+    "pre": "INSERT INTO `nfitem_valuetimesplits` (`itemid`, `start_time`, `duration`, `remote_start_time`, `remote_percentage`, `feed_guid`, `feed_url`, `item_guid`, `medium`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE remote_start_time = VALUES(remote_start_time), remote_percentage = VALUES(remote_percentage), feed_guid = VALUES(feed_guid), feed_url = VALUES(feed_url), item_guid = VALUES(item_guid), `medium` = VALUES(`medium`) "
+  },
+  {
+    "name": "Value",
+    "pre": "INSERT INTO `nfvalue` (`feedid`, `value_block`, `type`, `createdon`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE value_block = VALUES(value_block), type = VALUES(type) "
+  },
+  {
+    "name": "Funding",
+    "pre": "INSERT INTO `nffunding` (`feedid`, `url`, `message`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE url = VALUES(url), message = VALUES(message) "
+  },
+  {
+    "name": "GUID",
+    "pre": "INSERT INTO `nfguids` (`feedid`, `guid`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE guid = VALUES(guid) "
+  },
+  {
+    "name": "Medium",
+    "pre": "INSERT INTO `nfmediums` (`feedid`, `medium`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE medium = VALUES(medium) "
+  },
+  {
+    "name": "Podroll",
+    "pre": "INSERT INTO `nfpodrolls` (`feedid`, `feed_guid`, `feed_url`, `item_guid`, `medium`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE feed_url = VALUES(feed_url), `medium` = VALUES(`medium`) "
+  },
+  {
+    "name": "Location",
+    "pre": "INSERT INTO `nflocations` (`feedid`, `rel`, `locale`, `osm`, `country`, `latlon`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE locale = VALUES(locale), osm = VALUES(osm), country = VALUES(country), latlon = VALUES(latlon) "
+  },
+  {
+    "name": "FeedPersons",
+    "pre": "INSERT INTO `nfpersons` (`feedid`, `name`, `role`, `grp`, `img`, `href`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE role = VALUES(role), grp = VALUES(grp), img = VALUES(img) "
+  },
+  {
+    "name": "LiveItem",
+    "pre": "INSERT INTO `nfliveitems` (`feedid`, `title`, `link`, `description`, `guid`, `timestamp`, `timeadded`, `enclosure_url`, `enclosure_length`, `enclosure_type`, `itunes_explicit`, `image`, `start_time`, `end_time`, `status`, `content_link`) VALUES ",
+    "post": " ON DUPLICATE KEY UPDATE title = VALUES(title), link = VALUES(link), timestamp = VALUES(timestamp), enclosure_url = VALUES(enclosure_url), enclosure_type = VALUES(enclosure_type), image = VALUES(image), start_time = VALUES(start_time), end_time = VALUES(end_time), status = VALUES(status) "
+  }
+]

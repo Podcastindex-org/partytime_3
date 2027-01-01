@@ -1,0 +1,3 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/101.xml

@@ -1,0 +1,9 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/101.xml
+1758801540
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<title>Atom Show</title>
+<entry><id>e1</id><link rel="enclosure" href=""/><link rel="enclosure" href="https://example.com/b.mp3" length="x"/></entry>
+</feed>

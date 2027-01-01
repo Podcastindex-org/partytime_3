@@ -1,0 +1,21 @@
+[
+ "[logging]\ncg_log_errors_only=1\ncg_errlog=error.log\ncg_acclog=access.log\ncg_dbglog=debug.log\n\n[database]\ncg_dbhost=127.0.0.1\ncg_dbname=pcapi\ncg_dbuser=pt3oracle\ncg_dbpass=not-a-real-password\n\n[folders]\ncg_log=logs\n\n[tables]\ncg_table_newsfeeds=newsfeeds\ncg_table_newsfeed_items=nfitems\n\n[partytime]\ncg_partytime_hostid=7\n",
+ "[logging]\r\ncg_log_errors_only=1\r\ncg_errlog=error.log\r\ncg_acclog=access.log\r\ncg_dbglog=debug.log\r\n\r\n[database]\r\ncg_dbhost=127.0.0.1\r\ncg_dbname=pcapi\r\ncg_dbuser=pt3oracle\r\ncg_dbpass=not-a-real-password\r\n\r\n[folders]\r\ncg_log=logs\r\n\r\n[tables]\r\ncg_table_newsfeeds=newsfeeds\r\ncg_table_newsfeed_items=nfitems\r\n\r\n[partytime]\r\ncg_partytime_hostid=7\r\n",
+ "[global]\ncg_version=\"0.0.5\"\ncg_sys_version=\"0.0.5\"\n\n[database]\ncg_dbhost=10.0.0.1\ncg_dbuser=pcapi\ncg_dbpass=\"p@ss;word#1\"\ncg_dbname=pcapi\n\n[aggrivate]\ncg_aggrivate_hostid=7\n\n[partytime]\ncg_partytime_hostid=7\n\n[folders]\ncg_confroot=/opt/api.podcastindex.org\ncg_lockdir=\"/opt/api.podcastindex.org/run/\"\ncg_locksuffix=\".lock\"\n\n[tables]\ncg_table_newsfeeds=newsfeeds\ncg_table_newsfeed_items=nfitems\ncg_categorynames[]=\"Arts\"\ncg_categorynames[]=\"Climate\"\n",
+ "; comment\n# comment\n  ; indented comment\ntop=1\n[s]\na = b ; trailing comment\nc = d ; not a comment\ne = f\\#g\nh\ni=\nj = true\nk = false\nl = null\nm = \"true\"\nn = '5'\no = 'x'\np = \"\\u0041\"\nq=\"unterminated\nr = '\nt = \"\n",
+ "[a]\ny=1\n[a.b]\nx=2\n[a\\.c]\nz=3\n[d.e.f]\nw=4\n",
+ "[__proto__]\nx=1\n[s]\n__proto__=2\nk[]=1\nk[]=2\nv=1\nv[]=2\n[]=3\n",
+ "noequals\n=novalue\n[unterminated\n[ok]\nkey=value=with=equals\n",
+ "",
+ "\n\n\r\r\n",
+ "[s]\nkey=  spaced value  \nquoted=\"  spaced  \"\nsingle=' x '\nesc=a\\\\b\nesc2=a\\qb\nend=trailing\\\n",
+ "a[]=1\n[a.b]\nx=2",
+ "a[]=x\n[a]\n0=y",
+ "a[]=x\n[a]\nname=y\n1=z",
+ "k='1e400'\nm='-1e400'\nn='1e-400'",
+ "k=\"\\ud800x\"\nj=\"\\ud83d\\ude00\"\nq=\"\\u0041\\n\"",
+ "k='{\"b\":1,\"a\":[1,\"x\"],\"2\":0,\"1\":0}'",
+ "k='[1,2'",
+ "k='\"x\"'",
+ "\"\\ud800k\"=1\n[s]\n\"a\\udc00\"=2"
+]

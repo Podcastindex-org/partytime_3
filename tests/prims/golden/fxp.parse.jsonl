@@ -1,0 +1,38 @@
+{"in":{"t":"s","v":"<a><b>1</b><b>2</b></a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["b",{"t":"a","v":[{"t":"n","v":"1"},{"t":"n","v":"2"}]}]]}]]}}
+{"in":{"t":"s","v":"<a x=\"1\">t<b/>u</a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["b",{"t":"s","v":""}],["#text",{"t":"s","v":"tu"}],["attr",{"t":"o","v":[["@_x",{"t":"s","v":"1"}]]}]]}]]}}
+{"in":{"t":"s","v":"<a><b/></a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["b",{"t":"s","v":""}]]}]]}}
+{"in":{"t":"s","v":"<a><b></b></a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["b",{"t":"s","v":""}]]}]]}}
+{"in":{"t":"s","v":"<a><![CDATA[x]]>y</a>"},"out":{"t":"o","v":[["a",{"t":"s","v":"xy"}]]}}
+{"in":{"t":"s","v":"<a><a><a>deep</a></a></a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["a",{"t":"o","v":[["a",{"t":"s","v":"deep"}]]}]]}]]}}
+{"in":{"t":"s","v":"<a><parse-me-as-string><b>x</b></parse-me-as-string></a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["parse-me-as-string",{"t":"o","v":[["b",{"t":"s","v":"x"}]]}]]}]]}}
+{"in":{"t":"s","v":"<a x=\"&amp;amp;\" y=\"1.0\" z=\"\"/>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["attr",{"t":"o","v":[["@_x",{"t":"s","v":"&"}],["@_y",{"t":"s","v":"1.0"}],["@_z",{"t":"s","v":""}]]}]]}]]}}
+{"in":{"t":"s","v":"<a>  </a>"},"out":{"t":"o","v":[["a",{"t":"s","v":""}]]}}
+{"in":{"t":"s","v":"<a>1<b/>2</a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["b",{"t":"s","v":""}],["#text",{"t":"s","v":"12"}]]}]]}}
+{"in":{"t":"s","v":"<rss><channel><item><guid isPermaLink=\"false\">007</guid><title>0123</title></item><item><guid><b>g</b></guid></item></channel></rss>"},"out":{"t":"o","v":[["rss",{"t":"o","v":[["channel",{"t":"o","v":[["item",{"t":"a","v":[{"t":"o","v":[["guid",{"t":"o","v":[["#text",{"t":"n","v":"7"}],["attr",{"t":"o","v":[["@_isPermaLink",{"t":"s","v":"false"}]]}]]}],["title",{"t":"n","v":"123"}]]},{"t":"o","v":[["guid",{"t":"o","v":[["b",{"t":"s","v":"g"}]]}]]}]}]]}]]}]]}}
+{"in":{"t":"s","v":"<a><b>true</b><c>1e3</c><d>0x10</d><e>-0</e></a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["b",{"t":"b","v":true}],["c",{"t":"s","v":"1e3"}],["d",{"t":"n","v":"16"}],["e",{"t":"n","v":"-0"}]]}]]}}
+{"in":{"t":"s","v":"<a b=\"1\" b=\"2\"/>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["attr",{"t":"o","v":[["@_b",{"t":"s","v":"2"}]]}]]}]]}}
+{"in":{"t":"s","v":"<a>&lt;&amp;lt;</a>"},"out":{"t":"o","v":[["a",{"t":"s","v":"<<"}]]}}
+{"in":{"t":"s","v":"<a><!--x-->y</a>"},"out":{"t":"o","v":[["a",{"t":"s","v":"y"}]]}}
+{"in":{"t":"s","v":"<a><![CDATA[0]]></a>"},"out":{"t":"o","v":[["a",{"t":"s","v":""}]]}}
+{"in":{"t":"s","v":"<a><![CDATA[false]]></a>"},"out":{"t":"o","v":[["a",{"t":"s","v":""}]]}}
+{"in":{"t":"s","v":"<a><![CDATA[]]></a>"},"out":{"t":"o","v":[["a",{"t":"s","v":""}]]}}
+{"in":{"t":"s","v":"<a><![x]]></a>"},"out":{"t":"o","v":[["a",{"t":"s","v":"]]></"}]]}}
+{"in":{"t":"s","v":"<!DOCTYPE r [<!ENTITY e \"v$&w$$x\">\n<!ENTITY 0 \"z\">]><r a=\"&e;&0;\">&e; &0;</r>"},"out":{"t":"o","v":[["r",{"t":"o","v":[["#text",{"t":"s","v":"&e; z"}],["attr",{"t":"o","v":[["@_a",{"t":"s","v":"&e;z"}]]}]]}]]}}
+{"in":{"t":"s","v":"<a>1<b/>x</a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["b",{"t":"s","v":""}],["#text",{"t":"s","v":"1x"}]]}]]}}
+{"in":{"t":"s","v":"<a x=\"1\">t</a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["#text",{"t":"s","v":"t"}],["attr",{"t":"o","v":[["@_x",{"t":"s","v":"1"}]]}]]}]]}}
+{"in":{"t":"s","v":"<a><b>1</b><b>2</b><b x=\"y\"/></a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["b",{"t":"a","v":[{"t":"n","v":"1"},{"t":"n","v":"2"},{"t":"o","v":[["attr",{"t":"o","v":[["@_x",{"t":"s","v":"y"}]]}]]}]}]]}]]}}
+{"in":{"t":"s","v":"<a>\r\n t \r</a>"},"out":{"t":"o","v":[["a",{"t":"s","v":"t"}]]}}
+{"in":{"t":"s","v":"<a></a></b><c/>"},"throw":{"name":"TypeError","message":"Cannot read properties of undefined (reading 'addChild')"}}
+{"in":{"t":"s","v":"</a><b>t</b>"},"throw":{"name":"TypeError","message":"Cannot read properties of undefined (reading 'addChild')"}}
+{"in":{"t":"s","v":"<a><!-- c</a>"},"throw":{"name":"Error","message":"Comment is not closed."}}
+{"in":{"t":"s","v":"<a><?pi</a>"},"throw":{"name":"Error","message":"Pi Tag is not closed."}}
+{"in":{"t":"s","v":"<a><![CDATA[x</a>"},"throw":{"name":"Error","message":"CDATA is not closed."}}
+{"in":{"t":"s","v":"<a"},"throw":{"name":"TypeError","message":"Cannot read properties of undefined (reading 'tagName')"}}
+{"in":{"t":"s","v":"<a><b/></a>tail<c>x</c>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["b",{"t":"s","v":""}]]}],["c",{"t":"s","v":"x"}]]}}
+{"in":{"t":"s","v":"<parse-me-as-string>&amp;<b>1</b></parse-me-as-string>"},"out":{"t":"o","v":[["parse-me-as-string",{"t":"s","v":"&<b>1</b>"}]]}}
+{"in":{"t":"s","v":"<a><parse-me-as-string x=\"1\"/></a>"},"out":{"t":"o","v":[["a",{"t":"o","v":[["parse-me-as-string",{"t":"o","v":[["attr",{"t":"o","v":[["@_x",{"t":"s","v":"1"}]]}]]}]]}]]}}
+{"in":{"t":"s","v":"<:@>x</:@><a>y</a>"},"out":{"t":"o","v":[["a",{"t":"s","v":"y"}]]}}
+{"in":{"t":"s","v":"<a><#text>q</#text>r</a>"},"out":{"t":"o","v":[["a",{"t":"s","v":"[object Object]r"}]]}}
+{"in":{"t":"s","v":"<a><![abcde😀 more]]></a>"},"out":{"t":"o","v":[["a",{"t":"s16","v":[56832,32,109,111,114,101]}]]}}
+{"in":{"t":"s","v":"<a><![]]>XY😀</a>"},"out":{"t":"o","v":[["a",{"t":"s16","v":[93,93,62,88,89,55357,88,89,55357,56832]}]]}}
+{"in":{"t":"s","v":"<a><![ab😀c&amp;d😀]]></a>"},"out":{"t":"o","v":[["a",{"t":"s","v":"amp;d😀"}]]}}

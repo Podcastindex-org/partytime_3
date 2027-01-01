@@ -1,0 +1,13 @@
+{"in":{"t":"s","v":"https://e.com/a.m4v"},"out":{"t":"s","v":"video/mp4"}}
+{"in":{"t":"s","v":"https://e.com/a.mp4"},"out":{"t":"s","v":"video/mp4"}}
+{"in":{"t":"s","v":"https://e.com/a.avi"},"out":{"t":"s","v":"video/avi"}}
+{"in":{"t":"s","v":"https://e.com/a.mov"},"out":{"t":"s","v":"video/quicktime"}}
+{"in":{"t":"s","v":"https://e.com/a.mp3"},"out":{"t":"s","v":"audio/mpeg"}}
+{"in":{"t":"s","v":"https://e.com/a.m4a"},"out":{"t":"s","v":"audio/mp4"}}
+{"in":{"t":"s","v":"https://e.com/a.wav"},"out":{"t":"s","v":"audio/wav"}}
+{"in":{"t":"s","v":"https://e.com/a.ogg"},"out":{"t":"s","v":"audio/ogg"}}
+{"in":{"t":"s","v":"https://e.com/a.wmv"},"out":{"t":"s","v":"video/x-ms-wmv"}}
+{"in":{"t":"s","v":"https://e.com/a.MP3"},"out":{"t":"s","v":""}}
+{"in":{"t":"s","v":"https://e.com/a.mp3?x"},"out":{"t":"s","v":"audio/mpeg"}}
+{"in":{"t":"s","v":"https://e.com/a"},"out":{"t":"s","v":""}}
+{"in":{"t":"s","v":"https://e.com/a.mp4.mp3"},"out":{"t":"s","v":"video/mp4"}}

@@ -1,0 +1,24 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [
+    "https://example.com/feeds/101.xml"
+  ],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 101,
+      "url": "https://example.com/feeds/101.xml",
+      "content": "",
+      "itunes_id": null
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "WHERE feeds.url = \"https://example.com/feeds/101.xml\""
+    ]
+  },
+  "description": "URL argument switches to the checkone SELECT (4 columns) by url"
+}

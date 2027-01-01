@@ -1,0 +1,5 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/101.xml
+1758801540
+<!DOCTYPE html><html><head><title>Just a moment...</title></head><body><p>Please wait while your request is being verified...<br></p></body></html>

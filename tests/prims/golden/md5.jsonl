@@ -1,0 +1,8 @@
+{"in":{"t":"s","v":""},"out":{"t":"s","v":"d41d8cd98f00b204e9800998ecf8427e"}}
+{"in":{"t":"s","v":"abc"},"out":{"t":"s","v":"900150983cd24fb0d6963f7d28e17f72"}}
+{"in":{"t":"s","v":"null"},"out":{"t":"s","v":"37a6259cc0c1dae299a7866489dff0bd"}}
+{"in":{"t":"s","v":"undefined"},"out":{"t":"s","v":"5e543256c480ac577d30f76f9120eb74"}}
+{"in":{"t":"s","v":"😀"},"out":{"t":"s","v":"2a02eac39d716a70ecf37579185927b6"}}
+{"in":{"t":"s16","v":[55296]},"out":{"t":"s","v":"9b759040321a408a5c7768b4511287a6"}}
+{"in":{"t":"s","v":"é"},"out":{"t":"s","v":"66ddcd97cfdeabb2f6fb8a999b4bc76f"}}
+{"in":{"t":"s","v":"nullhttps://example.com/1.mp3"},"out":{"t":"s","v":"feac818588f64c6ff19807dbcac1f625"}}

@@ -1,0 +1,3 @@
+{"k":"sql","q":"SELECT feeds.id, feeds.title, feeds.url, feeds.content, feeds.newest_item_pubdate, feeds.update_frequency, feeds.podcast_owner, feeds.parsenow, feeds.dead, feeds.priority, MIN(apple.itunes_id) AS apple_itunes_id, feeds.itunes_id AS itunes_id, feeds.chash, COUNT(nfitems.id) AS itemcount, guids.guid AS podcastguid, feeds.podcast_chapters AS item_content_hash FROM newsfeeds AS feeds LEFT JOIN directory_apple AS apple ON feeds.url = apple.feed_url LEFT JOIN nfitems AS nfitems ON feeds.id = nfitems.feedid LEFT JOIN nfguids AS guids ON feeds.id = guids.feedid WHERE  TRUE=FALSE  GROUP BY feeds.id ORDER BY feeds.id ASC LIMIT 1000"}
+{"k":"unlink","path":"/opt/aggrivator/drinks.txt","ok":true}
+{"k":"exit","code":0}

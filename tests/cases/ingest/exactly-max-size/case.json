@@ -1,0 +1,42 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 78,
+      "title": "Old Title 78",
+      "url": "https://example.com/feeds/78.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [
+    {
+      "path": "feeds/78_200.txt",
+      "mode": "sparse",
+      "sizeBytes": 73400320
+    }
+  ],
+  "checks": {
+    "contains": [
+      "parse_errors=parse_errors+1",
+      "\"path\":\"/opt/aggrivator/saved/78_error.txt\",\"ok\":true"
+    ]
+  },
+  "description": "File of exactly 73,400,320 bytes is read (NUL body fails validation -> error path); the oracle at 35 MB skips it (D-005)",
+  "slow": true
+}

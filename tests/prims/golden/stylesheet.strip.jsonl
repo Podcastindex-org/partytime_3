@@ -1,0 +1,4 @@
+{"in":{"t":"s","v":"<?xml-stylesheet href=\"a\"?><a/>"},"out":{"t":"s","v":"<a/>"}}
+{"in":{"t":"s","v":"<?xml-stylesheet\nhref=\"a\"?>\n<?xml-stylesheet href=\"b\"?><a/>"},"out":{"t":"s","v":"\n<a/>"}}
+{"in":{"t":"s","v":"<?xml-stylesheet href=\"a\"<a/>"},"out":{"t":"s","v":"<?xml-stylesheet href=\"a\"<a/>"}}
+{"in":{"t":"s","v":"none"},"out":{"t":"s","v":"none"}}

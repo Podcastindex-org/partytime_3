@@ -1,0 +1,16 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": false,
+  "rows": [],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "\"path\":\"/opt/aggrivator/drinks.txt\",\"ok\":false"
+    ],
+    "exit": 0
+  },
+  "description": "drinks.txt absent at the end: unlink fails, still exit 0"
+}

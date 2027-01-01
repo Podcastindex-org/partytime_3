@@ -1,0 +1,49 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 101,
+      "title": "Old Title 101",
+      "url": "https://example.com/feeds/101.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [
+    {
+      "match": "t2.vtt",
+      "reply": {
+        "err": "ER_DATA_TOO_LONG"
+      }
+    },
+    {
+      "match": "VALUES  (1000,'https://example.com/t1.vtt',3) ON",
+      "nth": 1,
+      "reply": {
+        "err": "ER_LOCK_DEADLOCK"
+      }
+    }
+  ],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "VALUES  (1000,'https://example.com/t1.vtt',3) ON"
+    ],
+    "exit": 0
+  },
+  "description": "D-002 with D-001: after the split, a row statement deadlocks once and is retried"
+}

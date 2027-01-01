@@ -1,0 +1,22 @@
+0
+[[NO_ETAG]]
+https://example.com/feeds/101.xml
+1758801540
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <title>Channel &amp; Title</title>
+ <author>
+  <name>Channel Author</name>
+ </author>
+ <entry>
+  <yt:videoId>x1</yt:videoId>
+  <title>Tom &amp; &quot;Jerry&quot; &lt;3</title>
+  <published>2025-09-20T10:00:00+00:00</published>
+  <media:group>
+   <media:title>Tom &amp; &quot;Jerry&quot; &lt;3</media:title>
+   <media:content url="https://www.youtube.com/v/x1?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/x1/hqdefault.jpg" width="480" height="360"/>
+   <media:description>It's &gt; fine</media:description>
+  </media:group>
+ </entry>
+</feed>

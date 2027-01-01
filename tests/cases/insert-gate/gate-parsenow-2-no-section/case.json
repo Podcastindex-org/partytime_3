@@ -1,0 +1,35 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 101,
+      "title": "Old Title 101",
+      "url": "https://example.com/feeds/101.xml",
+      "content": "",
+      "newest_item_pubdate": 1758715200,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 2,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 5,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "exit": 1
+  },
+  "description": "parsenow 2 without a [partytime] config section: config.partytime is undefined -> crash",
+  "conf": {
+    "partytime": null
+  }
+}

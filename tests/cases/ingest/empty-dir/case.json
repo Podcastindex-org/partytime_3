@@ -1,0 +1,17 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "TRUE=FALSE",
+      "\"path\":\"/opt/aggrivator/drinks.txt\",\"ok\":true"
+    ],
+    "exit": 0
+  },
+  "description": "No feed files: SELECT with TRUE=FALSE, then drinks.txt unlink and exit 0"
+}

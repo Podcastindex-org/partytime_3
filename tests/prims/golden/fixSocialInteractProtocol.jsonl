@@ -1,0 +1,43 @@
+{"in":{"t":"s","v":""},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":" "},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"Full"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"full"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"trailer"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"BONUS"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"bonus episode"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"fulltrailer"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"garbage"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"u"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"n","v":"5"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"serial"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"Episodic"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"podcast"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"music"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"musicL"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"MUSICL"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"video"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"film"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"radio"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"course"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"audiobook"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"publisher"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"podcast music"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"live"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"LIVE"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"start"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"started"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"yes"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"true"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"end"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"ended"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"no"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"none"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"pending"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"pend"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":"activitypub"},"out":{"t":"n","v":"1"}}
+{"in":{"t":"s","v":"activity pub"},"out":{"t":"n","v":"1"}}
+{"in":{"t":"s","v":"ActivityPub"},"out":{"t":"n","v":"1"}}
+{"in":{"t":"s","v":"twitter"},"out":{"t":"n","v":"2"}}
+{"in":{"t":"s","v":"lightning"},"out":{"t":"n","v":"3"}}
+{"in":{"t":"s","v":"bluesky"},"out":{"t":"n","v":"0"}}
+{"in":{"t":"s","v":" "},"out":{"t":"n","v":"0"}}

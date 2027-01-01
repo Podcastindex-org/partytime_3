@@ -1,0 +1,39 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 101,
+      "title": "Old Title 101",
+      "url": "https://example.com/feeds/101.xml",
+      "content": "",
+      "newest_item_pubdate": 0,
+      "update_frequency": 9,
+      "podcast_owner": "",
+      "parsenow": 0,
+      "dead": 0,
+      "priority": 0,
+      "apple_itunes_id": null,
+      "itunes_id": null,
+      "chash": "",
+      "itemcount": 0,
+      "podcastguid": null,
+      "item_content_hash": ""
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [
+    {
+      "match": "INSERT INTO `nfitem_socialinteract`",
+      "reply": {
+        "err": "PROTOCOL_CONNECTION_LOST"
+      }
+    }
+  ],
+  "generated": [],
+  "checks": {
+    "exit": 1
+  },
+  "description": "Connection failure on the nfitem_socialinteract flush -> crash"
+}

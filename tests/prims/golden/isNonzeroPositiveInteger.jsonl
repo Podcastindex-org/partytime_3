@@ -1,0 +1,12 @@
+{"in":{"t":"s","v":"1"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"0"},"out":{"t":"b","v":false}}
+{"in":{"t":"s","v":"-1"},"out":{"t":"b","v":false}}
+{"in":{"t":"s","v":"007"},"out":{"t":"b","v":false}}
+{"in":{"t":"s","v":"1.5"},"out":{"t":"b","v":false}}
+{"in":{"t":"s","v":"1e3"},"out":{"t":"b","v":false}}
+{"in":{"t":"s","v":" 1"},"out":{"t":"b","v":false}}
+{"in":{"t":"s","v":"abc"},"out":{"t":"b","v":false}}
+{"in":{"t":"s","v":"9007199254740993"},"out":{"t":"b","v":false}}
+{"in":{"t":"s","v":"Infinity"},"out":{"t":"b","v":false}}
+{"in":{"t":"s","v":"12"},"out":{"t":"b","v":true}}
+{"in":{"t":"s","v":"NaN"},"out":{"t":"b","v":false}}

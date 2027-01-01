@@ -1,0 +1,20 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [],
+  "drinks": true,
+  "rows": [],
+  "firstInsertId": 1000,
+  "replies": [
+    {
+      "match": "SELECT",
+      "reply": {
+        "err": "ER_DATA_TOO_LONG"
+      }
+    }
+  ],
+  "generated": [],
+  "checks": {
+    "exit": 1
+  },
+  "description": "Feed-list SELECT fails -> crash"
+}

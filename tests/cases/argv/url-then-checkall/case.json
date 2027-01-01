@@ -1,0 +1,25 @@
+{
+  "nowMs": 1758801600000,
+  "argv": [
+    "https://example.com/feeds/101.xml",
+    "checkall"
+  ],
+  "drinks": true,
+  "rows": [
+    {
+      "id": 101,
+      "url": "https://example.com/feeds/101.xml",
+      "content": "",
+      "itunes_id": null
+    }
+  ],
+  "firstInsertId": 1000,
+  "replies": [],
+  "generated": [],
+  "checks": {
+    "contains": [
+      "WHERE feeds.url = \""
+    ]
+  },
+  "description": "URL before checkall: checkone query still used"
+}
